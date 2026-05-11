@@ -136,3 +136,4 @@ Some launchpads to trade memecoins:
 - [GetMoni](https://getmoni.io/)
 - [Ethos Network](https://ethos.network/)
 - [Kaito Yaps - PRE-TGE](https://yaps.kaito.ai/yapper-leaderboards)
+- [Web3 Discover - Hand-vetted Airdrop Directory](https://web3-discover.vercel.app) - 42 currently-claimable airdrops, deadline-sorted, "last verified" date stamped, includes a paste-your-wallet eligibility checker
